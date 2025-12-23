@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thanh toán PayPal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .box {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      width: 340px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      color: #003087;
+    }
+    p {
+      color: #555;
+      font-size: 14px;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #0070ba;
+      color: #fff;
+      border: none;
+      padding: 14px;
+      width: 100%;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+    button:hover {
+      background: #003087;
+    }
+    .note {
+      font-size: 12px;
+      margin-top: 10px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Thanh toán PayPal</h2>
+  <p>Vui lòng nhập số tiền cần thanh toán</p>
+
+  <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <input type="hidden" name="cmd" value="_xclick">
+    <input type="hidden" name="business" value="Dee200014Blanche794@outlook.com">
+    <input type="hidden" name="item_name" value="Thanh toán đơn hàng / dịch vụ">
+    <input type="hidden" name="currency_code" value="USD">
+
+    <input type="number" name="amount" placeholder="Số tiền (USD)" step="0.01" required>
+
+    <button type="submit">Thanh toán bằng PayPal</button>
+  </form>
+
+  <div class="note">
+    Thanh toán an toàn qua PayPal<br>
+    Hỗ trợ PayPal & thẻ Visa/MasterCard
+  </div>
+</div>
+
+</body>
+</html>
